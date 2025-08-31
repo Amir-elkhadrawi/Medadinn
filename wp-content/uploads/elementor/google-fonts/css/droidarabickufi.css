@@ -1,0 +1,23 @@
+/*
+ * Droid Arabic Kufi (Arabic) http://www.google.com/fonts/earlyaccess
+ */
+@font-face {
+  font-family: 'Droid Arabic Kufi';
+  font-style: normal;
+  font-weight: 400;
+  src: url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabickufi-4d68d735.eot);
+  src: url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabickufi-4d68d735.eot?#iefix) format('embedded-opentype'),
+       url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabickufi-4ccb2dec.woff2) format('woff2'),
+       url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabickufi-b0cdd0ae.woff) format('woff'),
+       url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabickufi-cda851bb.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Droid Arabic Kufi';
+  font-style: normal;
+  font-weight: 700;
+  src: url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabickufi-fe510c1d.eot);
+  src: url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabickufi-fe510c1d.eot?#iefix) format('embedded-opentype'),
+       url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabickufi-2bec884c.woff2) format('woff2'),
+       url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabickufi-64f7fe44.woff) format('woff'),
+       url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabickufi-c0370bc0.ttf) format('truetype');
+}

@@ -1,0 +1,23 @@
+/*
+ * Droid Arabic Naskh (Arabic) http://www.google.com/fonts/earlyaccess
+ */
+@font-face {
+  font-family: 'Droid Arabic Naskh';
+  font-style: normal;
+  font-weight: 400;
+  src: url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabicnaskh-64c8a311.eot);
+  src: url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabicnaskh-64c8a311.eot?#iefix) format('embedded-opentype'),
+       url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabicnaskh-00aa9847.woff2) format('woff2'),
+       url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabicnaskh-ea0836ba.woff) format('woff'),
+       url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabicnaskh-221de3b6.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Droid Arabic Naskh';
+  font-style: normal;
+  font-weight: 700;
+  src: url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabicnaskh-3500c361.eot);
+  src: url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabicnaskh-3500c361.eot?#iefix) format('embedded-opentype'),
+       url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabicnaskh-52831e45.woff2) format('woff2'),
+       url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabicnaskh-2e3e94b9.woff) format('woff'),
+       url(http://raj.local/wp-content/uploads/elementor/google-fonts/fonts/droidarabicnaskh-1b42d694.ttf) format('truetype');
+}
